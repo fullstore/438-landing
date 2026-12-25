@@ -13,9 +13,9 @@
     // the page script is lost on the way: show the plain page instead of an endless loader
     addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') document.documentElement.classList.remove('js'); }, true);
   </script>
-  <script type="module" crossorigin src="./assets/index-vkmsKG29.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/menu-BKr63CO5.js">
-  <link rel="stylesheet" crossorigin href="./assets/menu-Bgyart9H.css">
+  <script type="module" crossorigin src="./assets/index-hmfru-aJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/menu-ubBpr-Md.js">
+  <link rel="stylesheet" crossorigin href="./assets/menu-BISFdkgu.css">
 </head>
 <body>
   <a class="skip" href="#about">Перейти до змісту</a>
@@ -103,7 +103,10 @@
           <h2 data-fit>Вакансії</h2>
           <p class="vac__name">Обирай, якою легендою хочеш бути</p>
         </div>
-        <div class="vac__tabs" role="group" aria-label="Тип вакансій"></div>
+        <div class="vac__cats">
+          <button class="vac__cat" type="button" aria-expanded="false" aria-controls="vac-tabs"><span class="sr">Тип вакансій</span><i></i><span data-cat></span></button>
+          <div class="vac__tabs" id="vac-tabs" role="group" aria-label="Тип вакансій"></div>
+        </div>
       </div>
       <div class="vac__list" data-list></div>
       <div class="vac__stage">

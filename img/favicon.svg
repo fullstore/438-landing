@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <defs>
+    <path id="r" d="M763.5-146.1 422.5 134.9 465.3 162.2 161.9 412.3 204.9 439.8 190.1 483.4 277.6 442.6 234.7 415.3 538.1 165.2 495.1 137.7 836.3-143.3Z"/>
+    <path id="l" d="M-63.5-146.1 277.6 134.9 234.7 162.2 538.1 412.3 495.1 439.8 510 483.4 422.5 442.6 465.3 415.3 161.9 165.2 204.9 137.7-136.3-143.3Z"/>
+    <clipPath id="o"><path d="M0 0H700V700H0Z"/></clipPath>
+    <clipPath id="a"><path d="M53.4 53.4H646.6V646.6H53.4Z"/></clipPath>
+    <clipPath id="b"><path d="M37.6 37.6H662.4V662.4H37.6Z"/></clipPath>
+    <clipPath id="c"><path d="M12.3 12.3H687.8V687.8H12.3Z"/></clipPath>
+  </defs>
+  <path fill="#e9eff6" d="M0 0H700V700H0Z"/>
+  <path fill="#16305c" d="M12.3 12.3H687.8V687.8H12.3Z"/>
+  <path fill="none" stroke="#7fb4e6" stroke-width="15.8" d="M45.5 45.5H654.5V654.5H45.5Z"/>
+  <use href="#r" fill="none" stroke="#16305c" stroke-width="87.5" stroke-miterlimit="8" clip-path="url(#a)"/>
+  <use href="#r" fill="none" stroke="#7fb4e6" stroke-width="59.5" stroke-miterlimit="8" clip-path="url(#b)"/>
+  <use href="#r" fill="none" stroke="#16305c" stroke-width="28" stroke-miterlimit="8" clip-path="url(#c)"/>
+  <use href="#r" fill="#e9eff6" clip-path="url(#o)"/>
+  <use href="#l" fill="none" stroke="#16305c" stroke-width="87.5" stroke-miterlimit="8" clip-path="url(#a)"/>
+  <use href="#l" fill="none" stroke="#7fb4e6" stroke-width="59.5" stroke-miterlimit="8" clip-path="url(#b)"/>
+  <use href="#l" fill="none" stroke="#16305c" stroke-width="28" stroke-miterlimit="8" clip-path="url(#c)"/>
+  <use href="#l" fill="#e9eff6" clip-path="url(#o)"/>
+</svg>

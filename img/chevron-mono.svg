@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 740">
+  <!-- one colour: a frame, two bolts and a chevron; the gaps do the work of the second colour -->
+  <defs>
+    <path id="r" d="M470.1-118.1 247.3 100.8 275.4 122.2 77.1 317 105.2 338.4 95.5 372.4 152.7 340.7 124.6 319.3 322.9 124.5 294.8 103.1 517.6-115.9Z"/>
+    <path id="l" d="M-70.1-118.1 152.7 100.8 124.6 122.2 322.9 317 294.8 338.4 304.5 372.4 247.3 340.7 275.4 319.3 77.1 124.5 105.2 103.1-117.6-115.9Z"/>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="740">
+      <path fill="#fff" d="M0 0H400V540L200 740 0 540Z"/>
+      <path d="M34 34H366V526L200 692 34 526Z"/>
+      <use href="#r" stroke="#000" stroke-width="52" stroke-miterlimit="8"/>
+      <use href="#r" fill="#fff"/>
+      <use href="#l" stroke="#000" stroke-width="52" stroke-miterlimit="8"/>
+      <use href="#l" fill="#fff"/>
+      <path fill="#fff" d="M72 446 200 494 328 446V474L200 566 72 474Z"/>
+    </mask>
+  </defs>
+  <path d="M0 0H400V540L200 740 0 540Z" mask="url(#m)"/>
+</svg>

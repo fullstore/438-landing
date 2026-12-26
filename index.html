@@ -18,15 +18,17 @@
   <meta property="og:image:alt" content="Шеврон 438 ОББС">
   <meta property="og:locale" content="uk_UA">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./img/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="./img/favicon-180.png">
   <script>
     document.documentElement.classList.add('js');
     // the page script is lost on the way: show the plain page instead of an endless loader
     addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') document.documentElement.classList.remove('js'); }, true);
   </script>
-  <script type="module" crossorigin src="./assets/index-DhkdX2qP.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/menu-BgN-QO71.js">
-  <link rel="stylesheet" crossorigin href="./assets/menu-CQWU8xsj.css">
+  <script type="module" crossorigin src="./assets/index-DMpsUlXJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/menu-BV815Pfw.js">
+  <link rel="stylesheet" crossorigin href="./assets/menu-l5w2YuXx.css">
 </head>
 <body>
   <a class="skip" href="#about">Перейти до змісту</a>
@@ -70,7 +72,7 @@
         <h1 class="hero__title"><span data-fit>438 ОББС</span> <span data-fit>«Horns <em class="amp">&amp;</em> Hooves»</span></h1>
 
         <div class="hero__card">
-          <canvas class="hero__gl" role="img" aria-label="Хлопець у худі з ноутбуком. Під курсором він постає у формі Нацгвардії, у FPV-шоломі й з пультом керування"></canvas>
+          <div class="hero__gl" role="img" aria-label="Хлопець у худі з ноутбуком. Під курсором він постає у формі Нацгвардії, у FPV-шоломі й з пультом керування"></div>
         </div>
 
         <svg class="hero__sign" viewBox="0 0 900 520" aria-hidden="true">
@@ -101,7 +103,7 @@
 
     <section class="arsenal" id="arsenal" data-tone="light">
       <div class="arsenal__pin">
-        <canvas class="arsenal__gl" aria-hidden="true"></canvas>
+        <div class="arsenal__gl" aria-hidden="true"></div>
         <div class="arsenal__block">
           <h2 class="arsenal__title">Арсенал</h2>
           <ol class="arsenal__list"></ol>
@@ -124,7 +126,7 @@
       </div>
       <div class="vac__list" data-list></div>
       <div class="vac__stage">
-        <canvas class="vac__gl" aria-hidden="true"></canvas>
+        <div class="vac__gl" aria-hidden="true"></div>
         <div class="vac__heroes" role="group" aria-label="Обери героя"></div>
       </div>
       <p class="sr" role="status" data-picked></p>
@@ -153,7 +155,6 @@
       <a href="news.html">Новини</a>
     </nav>
     <div class="foot__call">
-      <p class="foot__role" role="status" data-tone="light"></p>
       <a class="btn" href="#vacancies">Хочу в команду!</a>
     </div>
     <ul class="foot__social" aria-label="Соцмережі">

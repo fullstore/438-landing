@@ -7,15 +7,26 @@
   <title>438 ОББС «Horns &amp; Hooves»</title>
   <meta name="description" content="438 окремий батальйон безпілотних систем «Horns &amp; Hooves». Обери свою роль: пілот, інженер або майстер.">
   <meta name="theme-color" content="#e3ebf4">
+  <!-- the card messengers show for a link; they need full addresses, change them together with the domain -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fullstore.github.io/438-landing/">
+  <meta property="og:title" content="438 ОББС «Horns &amp; Hooves»">
+  <meta property="og:description" content="438 окремий батальйон безпілотних систем. Обери, якою легендою хочеш бути.">
+  <meta property="og:image" content="https://fullstore.github.io/438-landing/img/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Шеврон 438 ОББС">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
   <script>
     document.documentElement.classList.add('js');
     // the page script is lost on the way: show the plain page instead of an endless loader
     addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') document.documentElement.classList.remove('js'); }, true);
-  </script>
-  <script type="module" crossorigin src="./assets/index-gxRvT2dn.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/menu-D1sfhebl.js">
-  <link rel="stylesheet" crossorigin href="./assets/menu-k58Sufjo.css">
+  </script>
+  <script type="module" crossorigin src="./assets/index-5TpHUmrg.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/menu-BjLQZsMR.js">
+  <link rel="stylesheet" crossorigin href="./assets/menu-ZxcK3vCh.css">
 </head>
 <body>
   <a class="skip" href="#about">Перейти до змісту</a>
@@ -76,12 +87,15 @@
     </section>
 
     <section class="about" id="about" data-tone="light">
-      <h2 class="about__title mix" data-fit>Про <em>підрозділ</em></h2>
-      <img class="about__chevron" src="./img/chevron.svg" alt="Шеврон 438 ОББС" width="27" height="50">
-      <div class="about__body">
-        <p class="about__lead mix">Зібрали пілотів, інженерів і майстрів, які воюють <em>головою</em></p>
-        <p class="about__text">Найнебезпечнішу роботу віддаємо дронам і роботам. Кожен борт проходить через власну майстерню й повертається в стрій.</p>
-        <a class="btn" href="about.html">Більше про підрозділ</a>
+      <div class="about__pin">
+        <i class="about__crest" aria-hidden="true"></i>
+        <div class="about__sky" aria-hidden="true"></div>
+        <div class="about__say">
+          <h2 class="about__title mix" data-fit>Про <em>підрозділ</em></h2>
+          <p class="about__lead mix">Зібрали пілотів, інженерів і майстрів, які воюють <em>головою</em></p>
+          <p class="about__text">Найнебезпечнішу роботу віддаємо дронам і роботам. Кожен борт проходить через власну майстерню й повертається в стрій.</p>
+          <a class="btn" href="about.html">Більше про підрозділ</a>
+        </div>
       </div>
     </section>
 
@@ -154,6 +168,6 @@
       <p>© 2026 438 ОББС <span>«Horns <em class="amp">&amp;</em> Hooves»</span></p>
     </div>
   </footer>
-
+
 </body>
 </html>

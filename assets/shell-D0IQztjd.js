@@ -1,1 +1,0 @@
-import{d as e,h as a,n,r,s,t,u as o}from"./menu-G4QZtb8z.js";document.querySelectorAll(`.head__nav a, .head .btn`).forEach(a=>e(a)),n({toTop:()=>scrollTo({top:0,behavior:o?`auto`:`smooth`})});var i=r({reduced:o});i.home(document.body),a.ticker.add(e=>i.render(e)),document.querySelectorAll(`main .btn`).forEach(a=>e(a)),t(),document.fonts.ready.then(()=>s(`.page h1, .page p`));
